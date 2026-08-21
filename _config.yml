@@ -7,7 +7,6 @@ first_name: Nils
 middle_name: A.
 last_name: Herrmann
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Nils A. Herrmann — PhD researcher at the Chair of Human-Centered Technologies for Learning, TUM Munich. Working on AI in education, large language models, and mechanistic interpretability.
 footer_text: >
@@ -29,11 +28,12 @@ back_to_top: true # set to false to disable the back to top button
 # -----------------------------------------------------------------------------
 
 # repo color theme
-# Host serving github-readme-stats cards. The public instance
-# (github-readme-stats.vercel.app) is frequently rate-limited/paused, so cards
-# may not render. Self-host your own on Vercel and set the URL here for reliable
-# images: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own
-repo_stats_host: https://github-readme-stats.vercel.app
+# Host serving the github-readme-stats card images on /repositories/.
+# The original public instance (github-readme-stats.vercel.app) is frequently
+# rate-limited/paused, so we use the drop-in github-stats-extended instance.
+# For maximum reliability, self-host either project on your own Vercel and set
+# the URL here: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own
+repo_stats_host: https://github-stats-extended.vercel.app
 repo_theme_light: default # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_theme_dark: dark # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_trophies:
@@ -630,9 +630,11 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+# Disabled so the /cv/ page renders from _data/cv.yml instead of the JSON résumé.
+# To use a JSON résumé instead, restore this block and fill assets/json/resume.json.
+# jekyll_get_json:
+#   - data: resume
+#     json: assets/json/resume.json # it can also be an url
 
 jsonresume:
   - basics
