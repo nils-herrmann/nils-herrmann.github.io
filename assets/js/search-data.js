@@ -25,33 +25,19 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
+          description: "Curriculum vitae of Nils A. Herrmann.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-people",
-          title: "people",
-          description: "members of the lab or group",
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "Courses, seminars, and workshops on data, machine learning, and generative AI.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/people/";
+            window.location.href = "/teaching/";
           },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/books/";
-              },
-            },{id: "dropdown-blog",
-              title: "blog",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/blog/";
-              },
-            },{id: "post-a-post-with-plotly-js",
+        },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
         
@@ -419,16 +405,14 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+            },},{id: "news-released-sprynger-in-softwarex-a-python-interface-to-springer-nature-for-scriptable-bibliometrics-snake",
+          title: 'Released sprynger in SoftwareX — a Python interface to Springer Nature for scriptable...',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-started-my-phd-at-the-chair-of-human-centered-technologies-for-learning-at-tum-munich-researching-ai-in-education-mortar-board",
+          title: 'Started my PhD at the Chair of Human-Centered Technologies for Learning at TUM...',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-our-paper-beyond-hate-differentiating-uncivil-and-intolerant-speech-in-multimodal-content-moderation-was-accepted-at-the-icwsm-2026-workshop",
+          title: 'Our paper Beyond Hate: Differentiating Uncivil and Intolerant Speech in Multimodal Content Moderation...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -502,6 +486,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://orcid.org/0009-0000-9429-2873", "_blank");
+        },
+      },{
+        id: 'social-work',
+        title: 'Work',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.edu.sot.tum.de/hctl/team/phd-researchers/nils-a-herrmann/", "_blank");
         },
       },{
       id: 'light-theme',
