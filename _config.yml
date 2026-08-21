@@ -29,6 +29,11 @@ back_to_top: true # set to false to disable the back to top button
 # -----------------------------------------------------------------------------
 
 # repo color theme
+# Host serving github-readme-stats cards. The public instance
+# (github-readme-stats.vercel.app) is frequently rate-limited/paused, so cards
+# may not render. Self-host your own on Vercel and set the URL here for reliable
+# images: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own
+repo_stats_host: https://github-readme-stats.vercel.app
 repo_theme_light: default # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_theme_dark: dark # https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md
 repo_trophies:

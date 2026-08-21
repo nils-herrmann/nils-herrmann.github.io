@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Released <a href="https://doi.org/10.1016/j.softx.2025.102186">sprynger</a> in *SoftwareX* — a Python interface to Springer Nature for scriptable bibliometrics. :snake:
+Released <a href="https://github.com/nils-herrmann/sprynger">sprynger</a> — a Python interface to Springer Nature for scriptable bibliometrics. :snake:

@@ -10,8 +10,8 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Room 257</p>
-    <p>School of Social Sciences and Technology</p>
-    <p>TUM Munich, Germany</p>
+    <p>Marsstraße 20-22</p>
+    <p>80335 München</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
