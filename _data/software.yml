@@ -1,0 +1,34 @@
+# Software shown on the /software/ page (_pages/software.md).
+# Fields:
+#   title        (required)
+#   description  (required) — one or two sentences
+#   url          (required) — main link; the thumbnail, title and "Website" button point here
+#   icon         (optional) — Font Awesome classes, shown when no img is set
+#   img          (optional) — logo/thumbnail path, e.g. assets/img/software/luki.png
+#   github       (optional) — repository URL
+#   paper        (optional) — URL of an accompanying publication
+
+- title: LuKI
+  description: >-
+    An online course on AI literacy for teachers, developed at TUM. It helps teachers understand how AI works,
+    reflect on its opportunities and risks, and use it purposefully in their teaching.
+  url: https://luki.edu.sot.tum.de
+  icon: fa-solid fa-chalkboard-user
+  img: assets/img/software/luki-map.jpg
+
+- title: KeKI
+  description: >-
+    Kinder Entdecken Künstliche Intelligenz — a course that introduces primary school students to artificial
+    intelligence in an age-appropriate, hands-on way.
+  url: https://keki-kurs.de
+  icon: fa-solid fa-child-reaching
+  img: assets/img/software/keki-map.jpg
+
+- title: sprynger
+  description: >-
+    A Python library for scholarly retrieval from the Springer Nature APIs. It makes it easy to query article and
+    book-chapter metadata and, where available, open-access full text for scriptable bibliometrics.
+  url: https://sprynger.readthedocs.io/en/stable/
+  icon: fa-brands fa-python
+  github: https://github.com/nils-herrmann/sprynger
+  paper: https://doi.org/10.1016/j.softx.2025.102186
